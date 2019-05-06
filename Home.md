@@ -7,7 +7,7 @@ The resulted answer is then acted upon by softmax.
 The paper describes a further parameter that can be used. 
 
 ### Process:
-1. For pose normalization, the paper uses CNN. 
+1. For pose normalization, the paper uses another CNN. 
 2. The paper uses ResNet100 and ResNet50. 
 3. Remove the topmost layer, and add another layer. 
 4. For error, the function uses a modification of softmax. 
